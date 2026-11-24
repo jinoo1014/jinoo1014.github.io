@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>경영보고서 신청 | 이안세무회계컨설팅</title>
-<meta name="description" content="이안세무회계컨설팅 경영보고서 신청서. 세무대리 수임동의 정보와 보고서 작성에 필요한 정보를 받습니다.">
+<title>경영리포트 신청 | 이안세무회계컨설팅</title>
+<meta name="description" content="이안세무회계컨설팅 경영리포트 신청서. 세무대리 수임동의 정보와 리포트 작성에 필요한 정보를 받습니다.">
 <meta name="robots" content="noindex">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="이안세무회계컨설팅">
-<meta property="og:title" content="경영보고서 신청 | 이안세무회계컨설팅">
-<meta property="og:description" content="신청서를 남겨주시면 홈택스 수임동의 후 경영보고서를 보내드립니다.">
+<meta property="og:title" content="경영리포트 신청 | 이안세무회계컨설팅">
+<meta property="og:description" content="신청서를 남겨주시면 홈택스 수임동의 후 경영리포트를 보내드립니다.">
 <meta property="og:url" content="https://jinoo1014.github.io/report">
 <meta property="og:image" content="https://jinoo1014.github.io/og-report.png">
 <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
 <meta name="referrer" content="no-referrer">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <!--
-  이안세무회계컨설팅 — 경영보고서 신청 페이지 (report.html, 261006 · 2차: 이름 추가, 메일·수임동의 유형 삭제 · 3차: 홈 링크 삭제 · 4차: 휴대전화 필수·일반전화 삭제, 안내 문구 정리 · 5차: 전화 안내 → 카카오톡 채널 · 6차: 비밀번호 안내 문구 간략화 · 7차: 링크 공유 미리보기(OG) 태그)
+  이안세무회계컨설팅 — 경영리포트 신청 페이지 (report.html, 261006 · 2차: 이름 추가, 메일·수임동의 유형 삭제 · 3차: 홈 링크 삭제 · 4차: 휴대전화 필수·일반전화 삭제, 안내 문구 정리 · 5차: 전화 안내 → 카카오톡 채널 · 6차: 비밀번호 안내 문구 간략화 · 7차: 링크 공유 미리보기(OG) 태그 · 8차(261124): 이름 경영보고서→경영리포트, 하단에 ian-tax.com 링크)
   · 접수 경로: 이 폼 → Apps Script(form=report) → 같은 구글시트의 '리포트신청' 탭 + 카카오톡 알림
   · 홈택스 비밀번호: 브라우저에서 RSA-OAEP(2048, SHA-256)로 암호화한 뒤 전송 → 시트에는 암호문만 저장
     복호화는 사무실 PC의 '보고서 열쇠 도구'(개인키)로만 가능. 아래 PUBLIC_KEY 에 공개키를 붙여넣어야 작동함.
@@ -121,12 +121,12 @@ footer{max-width:760px; margin:0 auto; padding:0 20px 40px; font-size:12.5px; co
 <main>
   <div class="head">
     <span class="k">Business Report</span>
-    <h1>경영보고서 신청</h1>
+    <h1>경영리포트 신청</h1>
     <p>홈택스 자료를 바탕으로 <span class="nw">예상 손익·부가세</span>와 <span class="nw">매출·매입 흐름</span>을 정리해 보내드립니다.</p>
     <ol class="steps">
       <li><b>01 신청서 작성</b>이름·상호·휴대전화와 홈택스 아이디를 남겨주세요.</li>
       <li><b>02 수임동의</b>보내드리는 수임동의 요청 문자에 따라 동의해 주세요.</li>
-      <li><b>03 보고서 발송</b>자료를 확인한 뒤 보고서를 보내드립니다.</li>
+      <li><b>03 리포트 발송</b>자료를 확인한 뒤 리포트를 보내드립니다.</li>
     </ol>
   </div>
 
@@ -158,8 +158,8 @@ footer{max-width:760px; margin:0 auto; padding:0 20px 40px; font-size:12.5px; co
         </fieldset>
 
         <fieldset>
-          <legend>경영보고서 작성용 정보</legend>
-          <p class="lg-sub">보고서 작성에 필요한 매출·매입 자료를 확인하는 데 사용됩니다.</p>
+          <legend>경영리포트 작성용 정보</legend>
+          <p class="lg-sub">리포트 작성에 필요한 매출·매입 자료를 확인하는 데 사용됩니다.</p>
           <div class="row">
             <div class="f">
               <label for="rHtId">홈택스 아이디<span class="req">*</span></label>
@@ -188,10 +188,10 @@ footer{max-width:760px; margin:0 auto; padding:0 20px 40px; font-size:12.5px; co
             <details>
               <summary>자세히 보기</summary>
               <table>
-                <tr><th>수집·이용 목적</th><td>세무대리 수임동의 요청 및 등록, 경영보고서 작성을 위한 홈택스 자료 확인, 신청 관련 연락</td></tr>
+                <tr><th>수집·이용 목적</th><td>세무대리 수임동의 요청 및 등록, 경영리포트 작성을 위한 홈택스 자료 확인, 신청 관련 연락</td></tr>
                 <tr><th>수집 항목</th><td>이름, 상호, 사업자번호, 휴대전화, 홈택스 아이디, 홈택스 비밀번호(암호화하여 수집)</td></tr>
-                <tr><th>보유·이용 기간</th><td>경영보고서 서비스 이용 기간. 서비스 해지 또는 동의 철회 요청 시 지체 없이 파기합니다.</td></tr>
-                <tr><th>동의 거부 권리</th><td>동의를 거부할 수 있습니다. 다만 거부하시면 경영보고서 신청이 제한됩니다.</td></tr>
+                <tr><th>보유·이용 기간</th><td>경영리포트 서비스 이용 기간. 서비스 해지 또는 동의 철회 요청 시 지체 없이 파기합니다.</td></tr>
+                <tr><th>동의 거부 권리</th><td>동의를 거부할 수 있습니다. 다만 거부하시면 경영리포트 신청이 제한됩니다.</td></tr>
               </table>
             </details>
           </div>
@@ -210,7 +210,7 @@ footer{max-width:760px; margin:0 auto; padding:0 20px 40px; font-size:12.5px; co
             </details>
           </div>
 
-          <button class="submit" id="rBtn" type="submit">경영보고서 신청하기</button>
+          <button class="submit" id="rBtn" type="submit">경영리포트 신청하기</button>
           <p class="status" id="rStatus" role="status" aria-live="polite"></p>
         </fieldset>
       </div>
@@ -219,7 +219,7 @@ footer{max-width:760px; margin:0 auto; padding:0 20px 40px; font-size:12.5px; co
         <div class="ok"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
         <h2>신청이 접수됐습니다</h2>
         <p>곧 휴대전화로 <b>홈택스 수임동의 요청 문자</b>를 보내드립니다.</p>
-        <p>문자 안내에 따라 동의해 주시면 자료 확인 후 보고서를 준비하겠습니다.</p>
+        <p>문자 안내에 따라 동의해 주시면 자료 확인 후 리포트를 준비하겠습니다.</p>
       </div>
     </form>
   </div>
@@ -227,7 +227,7 @@ footer{max-width:760px; margin:0 auto; padding:0 20px 40px; font-size:12.5px; co
 
 <footer>
   이안세무회계컨설팅 · 대표 세무사 서진우 · 사업자등록번호 798-63-00247<br>
-  서울특별시 강남구 밤고개로1길 10, 822호(수서현대벤쳐빌, 수서동) · 문의 <a href="http://pf.kakao.com/_JxjCrxb" target="_blank" rel="noopener">카카오톡 채널</a>
+  서울특별시 강남구 밤고개로1길 10, 822호(수서현대벤쳐빌, 수서동) · 문의 <a href="http://pf.kakao.com/_JxjCrxb" target="_blank" rel="noopener">카카오톡 채널</a> · <a href="https://ian-tax.com/">홈페이지</a>
 </footer>
 
 <script>
@@ -333,7 +333,7 @@ footer{max-width:760px; margin:0 auto; padding:0 20px 40px; font-size:12.5px; co
       if(j && j.ok){ $('formBody').style.display = 'none'; $('rDone').classList.add('show'); window.scrollTo({top:0, behavior:'smooth'}) }
       else throw 0;
     }).catch(function(){
-      btn.disabled = false; btn.textContent = '경영보고서 신청하기';
+      btn.disabled = false; btn.textContent = '경영리포트 신청하기';
       failKakao('전송에 실패했습니다. 비밀번호를 다시 입력해 주시거나');
     });
   });
